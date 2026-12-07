@@ -1,0 +1,7 @@
+subscription_id = "YOUR_SUBSCRIPTION_ID"
+tenant_id        = "YOUR_TENANT_ID"
+
+# Optional: override these defaults for your network.
+# location    = "eastus2"
+# name_prefix = "privateai"
+# vnet_cidr   = "10.60.0.0/16"
